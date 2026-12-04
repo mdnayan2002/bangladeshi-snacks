@@ -1,0 +1,140 @@
+/* Bangladesh Snacks Website - Custom CSS */
+
+/* Bangladesh inspired colors */
+#header {
+    border-top: 3px solid #006a4e;
+}
+
+#header div:first-child div ul li.current a {
+    color: #00a878;
+    border-bottom: 2px solid #00a878;
+}
+
+#header div:first-child div ul li a:hover {
+    color: #00a878;
+}
+
+#header > div > ul li a:hover {
+    color: #00a878;
+}
+
+/* Main headings */
+#body .header div h1 {
+    color: #006a4e;
+}
+
+#body .header div h3 {
+    color: #006a4e;
+}
+
+#body #about h1,
+#body #about h3 {
+    color: #00a878;
+}
+
+/* Golden text */
+#body .header div p {
+    color: #f4c542;
+}
+
+#body .header ul li span {
+    color: #f4c542;
+}
+
+/* Content headings */
+#body .footer div h3 {
+    color: #00a878;
+}
+
+#body .footer div.figure div h1 {
+    color: #00a878;
+}
+
+#body .footer div.figure div h1 a {
+    color: #00a878;
+}
+
+/* Search box */
+#snackInput {
+    padding: 12px;
+    width: 230px;
+    border: 2px solid #006a4e;
+    border-radius: 5px;
+    font-size: 15px;
+    margin: 10px;
+}
+
+/* Search button */
+#body button {
+    background-color: #006a4e;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#body button:hover {
+    background-color: #00a878;
+}
+
+/* Search result */
+#result {
+    color: #f4c542;
+    font-size: 17px;
+    line-height: 25px;
+    margin-top: 15px;
+}
+
+/* Welcome message */
+#welcome {
+    color: #00a878;
+    font-size: 25px;
+    font-family: 'DeliusSwashCaps-Regular';
+}
+
+/* Image hover effect */
+#body img {
+    transition: opacity 0.3s ease;
+}
+
+/* Mobile-friendly layout */
+@media screen and (max-width: 960px) {
+    body {
+        min-width: 320px;
+    }
+
+    #header div:first-child div,
+    #header > div > ul,
+    #body > div,
+    #body .header,
+    #body .body,
+    #body .about,
+    #footer div {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #body .header {
+        height: auto;
+    }
+
+    #body .header > img {
+        max-width: 90%;
+        height: auto;
+    }
+}/* Gallery image size */
+#content ul.gallery li a.figure img {
+    width: 220px !important;
+    height: 160px !important;
+    max-width: 220px !important;
+    object-fit: cover !important;
+}/* Special Foods images only */
+body.special-foods #content ul.article li div img {
+    width: 220px !important;
+    height: 160px !important;
+    max-width: 220px !important;
+    object-fit: cover !important;
+    display: block;
+}
